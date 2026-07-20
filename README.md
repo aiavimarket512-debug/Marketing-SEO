@@ -64,7 +64,7 @@ pip install reportlab
 | `/market quick <url>` | 60-second marketing snapshot |
 | `/market copy <url>` | Generate optimized copy with before/after examples |
 | `/market emails <topic>` | Generate complete email sequences |
-| `/market social <topic>` | 30-day social media content calendar |
+| `/market social <topic>` | 30-day social media content calendar with optional reviewed X/Twitter source packets |
 | `/market ads <url>` | Ad creative and copy for all platforms |
 | `/market funnel <url>` | Sales funnel analysis and optimization |
 | `/market competitors <url>` | Competitive intelligence report |
@@ -88,7 +88,7 @@ ai-marketing-claude/
 │   ├── market-audit/SKILL.md           # Full audit orchestration
 │   ├── market-copy/SKILL.md            # Copywriting analysis & generation
 │   ├── market-emails/SKILL.md          # Email sequence generation
-│   ├── market-social/SKILL.md          # Social media content calendar
+│   ├── market-social/SKILL.md          # Social media content calendar with optional reviewed sources
 │   ├── market-ads/SKILL.md             # Ad creative & copy
 │   ├── market-funnel/SKILL.md          # Funnel analysis & optimization
 │   ├── market-competitors/SKILL.md     # Competitive intelligence

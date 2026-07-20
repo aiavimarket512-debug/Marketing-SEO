@@ -23,8 +23,34 @@ Establish before generating any content:
 | **Key products/services** | Product/pricing pages | Promotional content topics |
 | **Unique selling points** | Homepage, feature pages | Differentiation in content |
 | **Competitors** | Industry analysis | Competitive content strategy |
+| **Reviewed X/Twitter sources** | User-provided TweetClaw, [Xquik](https://xquik.com/), Markdown, CSV, or JSON export | Ground hooks, objections, FAQs, and audience language |
 
-### 1.2 Platform Selection
+### 1.2 Optional X/Twitter Source Packet
+
+If the user provides reviewed X/Twitter source data from TweetClaw, Xquik, or
+another export, use it only as evidence for the calendar.
+
+Xquik is a hosted, closed-source third-party service independent of X Corp.
+
+**Accepted inputs:**
+- Public tweet URLs, exported Markdown, CSV, or JSON that the user already
+  reviewed.
+- Summaries from TweetClaw jobs such as tweet search, reply search, follower
+  export, user lookup, monitor summaries, or media analysis.
+
+**Rules:**
+- Do not ask this skill to fetch private accounts, DMs, cookies, passwords, API
+  keys, or session files.
+- Do not post, reply, DM, upload media, create monitors, configure webhooks, or
+  run giveaway draws from this skill.
+- Turn source evidence into content themes, hooks, audience language,
+  objections, FAQs, and example-safe paraphrases.
+- Cite the source packet name or URL in planning notes, but do not quote private
+  or unverified claims as facts.
+- Keep final output as a draft calendar for human review or handoff to a social
+  media manager.
+
+### 1.3 Platform Selection
 
 Recommend platforms based on business type and audience:
 
@@ -424,4 +450,6 @@ Full calendar saved to: SOCIAL-CALENDAR.md
 - If `COPY-SUGGESTIONS.md` exists, reuse value propositions and messaging
 - If `COMPETITOR-REPORT.md` exists, use competitor analysis for differentiation content
 - If `EMAIL-SEQUENCES.md` exists, align social content with email campaigns
+- If `TWEETCLAW-SOURCES.md`, `X-SOURCES.md`, or a reviewed X/Twitter export
+  exists, use it as source evidence only and keep the calendar in draft form
 - Suggest follow-up: `/market copy` for website messaging, `/market ads` for paid social
